@@ -1,0 +1,32 @@
+{
+  "n_rows": 183418,
+  "n_cells": 586,
+  "n_train_timesteps": 168,
+  "n_val_timesteps": 72,
+  "n_test_timesteps": 73,
+  "train_seq_range": [
+    0,
+    167
+  ],
+  "val_seq_range": [
+    168,
+    239
+  ],
+  "test_seq_range": [
+    240,
+    312
+  ],
+  "cell_id_format": "ENBID-CELLID",
+  "pm_features": [
+    "prb_util_dl_pct",
+    "prb_util_ul_pct",
+    "pdcp_vol_dl_mb",
+    "pdcp_vol_ul_mb",
+    "ho_succ_rate",
+    "erab_drop_rate_pct",
+    "ul_interference_dbm",
+    "cell_avail_pct",
+    "rrc_connected_mean"
+  ],
+  "demo_cluster_cells": 23
+}
